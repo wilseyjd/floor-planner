@@ -1,0 +1,18 @@
+.app {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.canvas-wrap {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  background: #13131f;
+}
+
+.canvas-wrap.tool-select { cursor: default; }
+.canvas-wrap.tool-wall   { cursor: crosshair; }
+.canvas-wrap.tool-room   { cursor: crosshair; }
+.canvas-wrap.tool-door   { cursor: cell; }
+.canvas-wrap.tool-window { cursor: cell; }
